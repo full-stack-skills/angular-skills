@@ -1,0 +1,4 @@
+interface:
+  display_name: "Angular"
+  short_description: "Angular framework including components, modules, services…"
+  default_prompt: "Use $angular to help with my current task: Provides comprehensive guidance for Angular framework including components, modules, services, dependency injection, routing, forms, and TypeScript integration."
